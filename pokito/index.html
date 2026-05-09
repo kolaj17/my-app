@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POKITO BOWLS - Healthy Food Delivery</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <button class="logo logo-btn" id="logo" onclick="navigateTo('home')">POKITO</button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="/" class="nav-link" onclick="navigateTo('home'); return false;">HOME</a></li>
+          <li><a href="/products" class="nav-link" onclick="navigateTo('products'); return false;">MENU</a></li>
+          <li><a href="/about" class="nav-link" onclick="navigateTo('about'); return false;">ABOUT</a></li>
+          <li><a href="/cart" class="cart-link" id="cartLink" onclick="navigateTo('cart'); return false;">CART</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div id="app"></div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <p>&copy; 2026 POKITO BOWLS. Healthy Doesn't Mean Boring.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
